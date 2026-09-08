@@ -153,6 +153,7 @@ export const ptPT = {
         illustrationAlt:
           'Ilustração editorial de um portátil, caderno, caneca e planta',
         annotation: 'Criar. Aprender. Melhorar.',
+        disciplines: 'Aplicações web\nDados relacionais\nInvestigação aplicada',
         name: 'Ivo Camacho',
         title:
           'Programador de software em aplicações web, dados e Machine Learning aplicado.',
@@ -167,9 +168,20 @@ export const ptPT = {
         readCaseStudy: 'Ler caso de estudo',
       },
       featured: {
-        title: 'Projetos',
+        label: 'Índice de trabalho',
+        title: 'Produto, investigação e aprendizagem aplicada.',
         description:
-          'Três projetos que representam desenvolvimento de produto, investigação aplicada e as decisões por detrás deste portefólio.',
+          'Três projetos, cada um nascido num contexto diferente e apresentado através das decisões que moldaram o resultado.',
+      },
+      profile: {
+        label: 'Perfil em síntese',
+        title: 'Um percurso construído entre código, dados e contexto.',
+        description:
+          'A cronologia detalhada está nas páginas Sobre Mim e CV. Aqui, os fios essenciais juntam-se num registo profissional compacto.',
+        experience: 'Experiência recente',
+        tools: 'Áreas técnicas',
+        education: 'Formação',
+        about: 'Explorar o perfil completo',
       },
       experience: {
         title: 'Experiência',
@@ -537,7 +549,7 @@ export const ptPT = {
           theme: {
             title: 'Temas desenhados através de tokens',
             body:
-              'Os modos claro e escuro partilham variáveis CSS semânticas, mas usam superfícies e contraste intencionais. A preferência guardada ou do sistema é aplicada antes do React para evitar uma mudança de tema visível.',
+              'O modo claro é o tema inicial, enquanto a escolha explícita entre claro e escuro fica guardada para visitas futuras. Variáveis CSS semânticas definem superfícies e contraste próprios, e a preferência é aplicada antes do React para evitar uma mudança de tema visível.',
           },
           accessibility: {
             title: 'A navegação permanece utilizável',

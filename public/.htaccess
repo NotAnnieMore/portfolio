@@ -1,9 +1,13 @@
 Options -MultiViews
 RewriteEngine On
 
+# Use one canonical HTTPS origin while preserving the current route and query.
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} !^ivocamacho\.com$ [NC]
+RewriteRule ^ https://ivocamacho.com%{REQUEST_URI} [R=301,L,NE]
+
 RewriteCond %{REQUEST_FILENAME} -f [OR]
 RewriteCond %{REQUEST_FILENAME} -d
 RewriteRule ^ - [L]
 
 RewriteRule ^ index.html [L]
-

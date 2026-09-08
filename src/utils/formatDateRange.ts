@@ -6,11 +6,16 @@ function formatDate(value: string, locale: Locale) {
   const [year, month] = value.split('-').map(Number)
   if (!year || !month) return value
 
-  return new Intl.DateTimeFormat(locale === 'pt' ? 'pt-PT' : 'en-GB', {
-    month: 'short',
-    year: 'numeric',
-    timeZone: 'UTC',
-  }).format(new Date(Date.UTC(year, month - 1, 1)))
+  const date = new Date(Date.UTC(year, month - 1, 1))
+  const monthLabel = new Intl.DateTimeFormat(
+    locale === 'pt' ? 'pt-PT' : 'en-GB',
+    {
+      month: 'short',
+      timeZone: 'UTC',
+    },
+  ).format(date)
+
+  return `${monthLabel} ${year}`
 }
 
 export function formatDateRange(
@@ -23,4 +28,3 @@ export function formatDateRange(
   const end = endDate ? formatDate(endDate, locale) : presentLabel
   return `${start} — ${end}`
 }
-

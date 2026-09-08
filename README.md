@@ -134,7 +134,7 @@ For an urgent PDF-only update, the file can be replaced directly in the deployed
 
 `npm run build` creates the static production output in `dist/`. The contents can be uploaded to the document root configured for `ivocamacho.com`.
 
-The `.htaccess` file in `public/` is copied to `dist/` and provides the fallback required for direct access to client-side routes such as `/en/projects` and `/pt/about` on Apache hosting.
+The `.htaccess` file in `public/` is copied to `dist/`. It redirects requests to the canonical `https://ivocamacho.com` origin while preserving each route and query string, and provides the fallback required for direct access to client-side routes such as `/en/projects` and `/pt/about` on Apache hosting.
 
 ## Links
 

@@ -1,5 +1,5 @@
 import { Moon, Sun } from 'lucide-react'
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
 
 import {
@@ -12,20 +12,6 @@ import {
 export function ThemeToggle() {
   const { t } = useTranslation()
   const [theme, setTheme] = useState<Theme>(getAppliedTheme)
-
-  useEffect(() => {
-    if (localStorage.getItem(THEME_STORAGE_KEY)) return
-
-    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)')
-    const handleChange = () => {
-      const systemTheme: Theme = mediaQuery.matches ? 'dark' : 'light'
-      applyTheme(systemTheme)
-      setTheme(systemTheme)
-    }
-
-    mediaQuery.addEventListener('change', handleChange)
-    return () => mediaQuery.removeEventListener('change', handleChange)
-  }, [])
 
   const nextTheme: Theme = theme === 'dark' ? 'light' : 'dark'
 
@@ -54,4 +40,3 @@ export function ThemeToggle() {
     </button>
   )
 }
-

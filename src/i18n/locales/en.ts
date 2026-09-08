@@ -153,6 +153,7 @@ export const en = {
         illustrationAlt:
           'Editorial illustration of a laptop, notebook, coffee mug, and leafy plant',
         annotation: 'Build. Learn. Improve.',
+        disciplines: 'Web applications\nRelational data\nApplied research',
         name: 'Ivo Camacho',
         title:
           'Software developer focused on web applications, data, and applied machine learning.',
@@ -167,9 +168,20 @@ export const en = {
         readCaseStudy: 'Read case study',
       },
       featured: {
-        title: 'Projects',
+        label: 'Work index',
+        title: 'Product, research, and applied learning.',
         description:
-          'Three projects that represent product development, applied research, and the decisions behind this portfolio.',
+          'Three projects, each rooted in a different context and presented through the decisions that shaped the result.',
+      },
+      profile: {
+        label: 'Profile in brief',
+        title: 'A path built between code, data, and context.',
+        description:
+          'The detailed chronology lives on the About and CV pages. Here, the essential threads come together in one compact professional record.',
+        experience: 'Recent experience',
+        tools: 'Technical areas',
+        education: 'Education',
+        about: 'Explore the full profile',
       },
       experience: {
         title: 'Experience',
@@ -536,7 +548,7 @@ export const en = {
           theme: {
             title: 'Themes are designed through tokens',
             body:
-              'Light and dark modes share semantic CSS variables but use intentionally different surfaces and contrast. Stored or system preference is applied before React loads to avoid a visible theme flash.',
+              'Light is the initial theme, while a reader’s explicit light or dark choice is stored for future visits. Semantic CSS variables provide intentionally different surfaces and contrast, and the preference is applied before React loads to avoid a visible theme flash.',
           },
           accessibility: {
             title: 'Navigation remains usable',

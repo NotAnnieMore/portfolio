@@ -3,6 +3,7 @@ import { useParams } from 'react-router'
 
 import { PageIntro } from '../components/layout/PageIntro'
 import { AlsThesisCaseStudy } from '../components/projects/AlsThesisCaseStudy'
+import { CookbookCaseStudy } from '../components/projects/CookbookCaseStudy'
 import { JobApplicationTrackerCaseStudy } from '../components/projects/JobApplicationTrackerCaseStudy'
 import { PortfolioCaseStudy } from '../components/projects/PortfolioCaseStudy'
 import { getProjectBySlug } from '../data/projects'
@@ -26,11 +27,24 @@ export function ProjectPage() {
     return <AlsThesisPage project={project} />
   }
 
+  if (project.id === 'cookbook') {
+    return <CookbookPage project={project} />
+  }
+
   if (project.id === 'professional-portfolio') {
     return <PortfolioPage project={project} />
   }
 
   return <ProjectPlaceholder project={project} />
+}
+
+function CookbookPage({ project }: { project: Project }) {
+  const { t } = useTranslation()
+  const title = t(`${project.translationKey}.title`)
+  const description = t('pages.project.cookbook.metaDescription')
+  usePageMeta(`${title} — Ivo Camacho`, description)
+
+  return <CookbookCaseStudy project={project} />
 }
 
 function PortfolioPage({ project }: { project: Project }) {

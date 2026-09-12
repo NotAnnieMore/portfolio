@@ -63,6 +63,35 @@ export const ptPT = {
         studyTwoDistributionsImageCaption:
           'No Estudo II, os grupos diferiram sobretudo no atraso do diagnóstico e no declive da marcha. As diferenças apoiam a explicação das previsões, sem estabelecer causalidade.',
       },
+      cookbook: {
+        title: 'Cookbook',
+        summary:
+          'Um livro de receitas privado, partilhado e pensado primeiro para telemóvel, com importação assistida, sincronização em tempo real e um modo de cozinha próprio.',
+        recipeImageAlt:
+          'Página de receita do Cookbook para salame de chocolate branco, com detalhes e uma fotografia grande do prato',
+        recipeImageCaption:
+          'Uma receita completa reúne identidade, informação prática, etiquetas e fotografia numa composição editorial.',
+        addRecipeImageAlt:
+          'Diálogo do Cookbook com criação manual, importação de texto e importação por ligação',
+        addRecipeImageCaption:
+          'Três pontos de entrada acomodam receitas que começam como ideia, texto copiado ou ligação pública.',
+        importPreviewImageAlt:
+          'Preview editável do Cookbook após importar uma receita de um website público',
+        importPreviewImageCaption:
+          'A informação importada surge num preview editável e nunca é guardada sem confirmação explícita.',
+        homeMobileImageAlt:
+          'Página inicial móvel do Cookbook com uma sugestão de receita',
+        homeMobileImageCaption:
+          'A página inicial, pensada primeiro para telemóvel, torna a coleção partilhada útil no momento de escolher o que cozinhar.',
+        cookModeImageAlt:
+          'Modo de cozinha do Cookbook com um passo da receita, ingredientes, progresso e temporizador',
+        cookModeImageCaption:
+          'O modo de cozinha mantém cada passo, os respetivos ingredientes, o progresso e os temporizadores visíveis sem regressar à receita completa.',
+        brandImageAlt:
+          'Quadro de identidade do Chef Pitéu com poses da mascote, expressões, detalhes e paleta cromática',
+        brandImageCaption:
+          'O Chef Pitéu dá a uma pequena ferramenta privada uma identidade calorosa e reconhecível nos momentos de orientação e feedback.',
+      },
       professionalPortfolio: {
         title: 'Portefólio Profissional',
         summary:
@@ -210,13 +239,14 @@ export const ptPT = {
       description:
         'Uma seleção focada de desenvolvimento de produto e investigação aplicada, apresentada através do problema, das decisões e do sistema resultante.',
       featuredLabel: 'Projetos em destaque',
-      selectedTitle: 'Três projetos, três contextos',
+      selectedTitle: 'Quatro projetos, quatro contextos',
       featuredIntroduction:
         'Problemas diferentes, contextos diferentes e a mesma curiosidade: construir soluções úteis na interseção entre tecnologia, pessoas e impacto.',
       featuredNote: 'Projetos reais\nContextos reais\nAprendizagem contínua',
       imageNotes: {
         tracker: 'Organizar. Acompanhar. Avançar.',
         thesis: 'Dos dados à compreensão.',
+        cookbook: 'Guardar. Cozinhar. Partilhar.',
         portfolio: 'Construir, testar, evoluir.',
       },
       viewProject: 'Ver projeto',
@@ -466,6 +496,99 @@ export const ptPT = {
             'O trabalho não propõe que as previsões determinem cuidados de forma isolada. O resultado é um pipeline de investigação reprodutível e uma leitura prudente de onde os modelos informam, onde falham e do que precisaria de validação adicional antes de qualquer uso clínico.',
         },
       },
+      cookbook: {
+        metaDescription:
+          'Caso de estudo de um livro de receitas privado, partilhado e pensado primeiro para telemóvel, desenvolvido com Next.js, Supabase, sincronização em tempo real, importação assistida e modo de cozinha.',
+        eyebrow: 'Caso de estudo de produto · Aplicação privada',
+        introduction:
+          'Um livro de receitas partilhado, desenhado para duas pessoas e para os momentos reais à volta da cozinha: guardar uma ideia, organizá-la, escolher o que fazer e seguir a receita sem atrito.',
+        privateNote:
+          'A aplicação é privada. O repositório público e estes ecrãs selecionados documentam o produto sem expor acessos ou dados pessoais.',
+        facts: {
+          role: {
+            label: 'Papel',
+            value: 'Design de produto, identidade visual e desenvolvimento full-stack',
+          },
+          year: { label: 'Ano', value: '2026' },
+          access: { label: 'Acesso', value: 'Privado · Online e mantido' },
+          stack: {
+            label: 'Stack principal',
+            value: 'Next.js 16 · Supabase · PostgreSQL · PWA',
+          },
+        },
+        highlights: {
+          people: { value: '2', label: 'pessoas na mesma coleção' },
+          entryPaths: { value: '3', label: 'formas de adicionar uma receita' },
+          sync: { value: 'Tempo real', label: 'sincronização da coleção' },
+        },
+        context: {
+          title: 'Um livro de receitas de casa, não mais um arquivo de links',
+          body:
+            'As receitas chegavam por mensagens, websites, notas de família e adaptações improvisadas. Guardar ligações não preservava a versão útil, enquanto as plataformas genéricas acrescentavam descoberta social onde a necessidade real era uma coleção pequena, fiável e partilhada.',
+          bodyTwo:
+            'O Cookbook foi por isso desenhado como um produto privado para o Ivo e a Ana: rápido no telemóvel, confortável no computador e centrado na própria receita, sem feeds sociais ou perfis públicos.',
+        },
+        routine: {
+          title: 'Toda a rotina cabe no mesmo produto',
+          collection: {
+            title: 'Uma coleção partilhada',
+            body:
+              'Pesquisa, etiquetas, favoritos, avaliações individuais e atualizações em tempo real mantêm as duas pessoas alinhadas sem duplicar receitas ou decisões.',
+          },
+          recipe: {
+            title: 'Receitas que se adaptam',
+            body:
+              'Medidas europeias, ajuste de doses, fotografias, tempos, dificuldade e passos editáveis transformam uma ideia guardada em algo utilizável.',
+          },
+          cooking: {
+            title: 'Um modo para a cozinha',
+            body:
+              'O Modo de Cozinha apresenta um passo de cada vez, com ingredientes contextuais, progresso, opção de manter o ecrã ativo e vários temporizadores.',
+          },
+        },
+        import: {
+          title: 'Ajudar na importação, manter a decisão humana',
+          body:
+            'Uma receita pode ser escrita manualmente, colada como texto ou importada de uma ligação pública. Os dados estruturados e o parsing local são usados primeiro; o Gemini só ajuda quando a fonte precisa de revisão ou o percurso determinístico não a consegue organizar com confiança.',
+          bodyTwo:
+            'Todos os percursos terminam no mesmo preview editável. Nada é guardado antes de o utilizador verificar nomes, quantidades, passos, tempos e etiquetas e confirmar explicitamente o resultado.',
+        },
+        architecture: {
+          title: 'Privado por desenho, útil em vários dispositivos',
+          description:
+            'A estrutura técnica acompanha o âmbito reduzido da casa, mantendo proteções de produção e fronteiras claras entre interface, dados, media e parsing assistido.',
+          interface: {
+            title: 'Next.js + React',
+            body: 'Rotas mobile-first, renderização no servidor, interações focadas no cliente e uma PWA instalável.',
+          },
+          data: {
+            title: 'Supabase + PostgreSQL',
+            body: 'Autenticação, receitas relacionais, atualizações em tempo real e Row Level Security para acesso privado.',
+          },
+          media: {
+            title: 'Imagens em storage privado',
+            body: 'Recorte controlado pelo utilizador, uploads validados e otimização automática para WebP com Sharp.',
+          },
+          assist: {
+            title: 'Assistência de IA delimitada',
+            body: 'Resultados validados com Zod, extração determinística em primeiro lugar e Gemini como fallback sujeito a revisão.',
+          },
+          note:
+            'O repositório inclui também cobertura automatizada para importação, operações de receitas, temporizadores, autenticação, storage e validação.',
+        },
+        identity: {
+          title: 'Uma ferramenta privada também pode ter personalidade',
+          body:
+            'Tipografia editorial calorosa, uma paleta ligada à comida e o Chef Pitéu transformam momentos operacionais repetidos numa experiência próxima. A mascote apoia orientação e feedback sem retirar atenção à receita.',
+        },
+        outcome: {
+          title: 'Um pequeno produto construído à volta de um hábito real e partilhado',
+          body:
+            'O Cookbook está online como aplicação privada e cobre o ciclo completo entre guardar e cozinhar uma receita: coleção, importação, revisão, imagens, ajuste de doses, favoritos, avaliações, passos, temporizadores, backup e sincronização em tempo real.',
+          bodyTwo:
+            'Manter o acesso privado faz parte da decisão de produto; não é uma demonstração em falta. O caso de estudo usa ecrãs selecionados e o repositório público para tornar visíveis o design de interação e a engenharia sem abrir os dados da casa.',
+        },
+      },
       portfolio: {
         metaDescription:
           'Caso de estudo do portefólio profissional bilingue, acessível e responsivo de Ivo Camacho, desenvolvido com React, TypeScript, Vite e i18next.',
@@ -483,7 +606,7 @@ export const ptPT = {
         },
         highlights: {
           languages: { value: '2', label: 'idiomas na mesma interface' },
-          caseStudies: { value: '3', label: 'casos de estudo detalhados' },
+          caseStudies: { value: '4', label: 'casos de estudo detalhados' },
           technicalAreas: { value: '6', label: 'áreas técnicas sustentadas por evidência' },
         },
         purpose: {
@@ -491,7 +614,7 @@ export const ptPT = {
           body:
             'O objetivo era permitir que um recrutador ou leitor técnico compreendesse, em poucos minutos, em que áreas trabalho, o que construí e como tomo decisões. Um repositório já mostra ficheiros e commits; este site acrescenta contexto, compromissos e resultados.',
           bodyTwo:
-            'Daí resulta uma estrutura principal reduzida — Início, Projetos, Sobre e CV — e três projetos apresentados em profundidade. A prioridade do conteúdo segue o valor profissional, não a quantidade ou a data dos repositórios.',
+            'Daí resulta uma estrutura principal reduzida — Início, Projetos, Sobre Mim e CV — e quatro projetos apresentados em profundidade. A prioridade do conteúdo segue o valor profissional, não a quantidade ou a data dos repositórios.',
         },
         principles: {
           title: 'Um sistema editorial, não uma estética de template',
@@ -634,7 +757,7 @@ export const ptPT = {
         impact: {
           label: 'Do código ao impacto',
           title: 'Projetos que transformam conhecimento em soluções reais.',
-          projects: { value: '03', label: 'casos de estudo em detalhe' },
+          projects: { value: '04', label: 'casos de estudo em detalhe' },
           areas: { value: '03', label: 'áreas centrais de atuação' },
           languages: { value: '02', label: 'idiomas em todo o website' },
         },

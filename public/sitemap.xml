@@ -50,6 +50,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ivocamacho.com/en/projects/als-prognosis-thesis" />
   </url>
   <url>
+    <loc>https://ivocamacho.com/en/projects/cookbook</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ivocamacho.com/en/projects/cookbook" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://ivocamacho.com/pt/projects/cookbook" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ivocamacho.com/en/projects/cookbook" />
+  </url>
+  <url>
+    <loc>https://ivocamacho.com/pt/projects/cookbook</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ivocamacho.com/en/projects/cookbook" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://ivocamacho.com/pt/projects/cookbook" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ivocamacho.com/en/projects/cookbook" />
+  </url>
+  <url>
     <loc>https://ivocamacho.com/en/projects/professional-portfolio</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://ivocamacho.com/en/projects/professional-portfolio" />
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://ivocamacho.com/pt/projects/professional-portfolio" />

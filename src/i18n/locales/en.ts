@@ -63,6 +63,35 @@ export const en = {
         studyTwoDistributionsImageCaption:
           'In Study II, the groups differed most clearly in diagnostic delay and walking slope. These differences help explain predictions without establishing causality.',
       },
+      cookbook: {
+        title: 'Cookbook',
+        summary:
+          'A private, shared, mobile-first recipe book with assisted import, real-time synchronisation, and a dedicated cooking mode.',
+        recipeImageAlt:
+          'Cookbook recipe page for white chocolate salami with recipe details and a large food photograph',
+        recipeImageCaption:
+          'A complete recipe brings its identity, practical details, tags, and photograph into one editorial composition.',
+        addRecipeImageAlt:
+          'Cookbook dialog offering manual creation, text import, and link import',
+        addRecipeImageCaption:
+          'Three entry paths accommodate recipes that start as an idea, copied text, or a public link.',
+        importPreviewImageAlt:
+          'Editable Cookbook preview after importing a recipe from a public website',
+        importPreviewImageCaption:
+          'Imported information is shown in an editable preview and is never saved without explicit confirmation.',
+        homeMobileImageAlt:
+          'Cookbook mobile home page with a recipe suggestion',
+        homeMobileImageCaption:
+          'The mobile-first home page makes the shared collection useful at the moment of choosing what to cook.',
+        cookModeImageAlt:
+          'Cookbook cooking mode showing a recipe step, ingredients, progress, and a timer',
+        cookModeImageCaption:
+          'Cooking mode keeps each step, its ingredients, progress, and timers visible without returning to the full recipe.',
+        brandImageAlt:
+          'Chef Pitéu Cookbook brand board with mascot poses, expressions, details, and colour palette',
+        brandImageCaption:
+          'Chef Pitéu gives a small private utility a warm, recognisable identity across guidance and feedback states.',
+      },
       professionalPortfolio: {
         title: 'Professional Portfolio',
         summary:
@@ -209,13 +238,14 @@ export const en = {
       description:
         'A focused selection of product development and applied research, presented through the problem, the decisions, and the resulting system.',
       featuredLabel: 'Featured projects',
-      selectedTitle: 'Three projects, three contexts',
+      selectedTitle: 'Four projects, four contexts',
       featuredIntroduction:
         'Different problems, different settings, and the same curiosity: building useful solutions at the intersection of technology, people, and impact.',
       featuredNote: 'Real projects\nReal contexts\nContinuous learning',
       imageNotes: {
         tracker: 'Organise. Track. Move forward.',
         thesis: 'From data to understanding.',
+        cookbook: 'Collect. Cook. Share.',
         portfolio: 'Build, test, evolve.',
       },
       viewProject: 'View project',
@@ -465,6 +495,99 @@ export const en = {
             'The work does not propose that predictions should determine care in isolation. Its output is a reproducible research pipeline and a cautious account of where the models are informative, where they fail, and what would need further validation before clinical use.',
         },
       },
+      cookbook: {
+        metaDescription:
+          'Case study of a private, shared, mobile-first cookbook built with Next.js, Supabase, real-time synchronisation, assisted import, and a dedicated cooking mode.',
+        eyebrow: 'Product case study · Private application',
+        introduction:
+          'A shared recipe book designed for two people and for the real moments around cooking: collecting an idea, organising it, choosing what to make, and following it without friction in the kitchen.',
+        privateNote:
+          'The application is private. The public repository and these selected screens document the product without exposing access or personal data.',
+        facts: {
+          role: {
+            label: 'Role',
+            value: 'Product design, visual identity, and full-stack development',
+          },
+          year: { label: 'Year', value: '2026' },
+          access: { label: 'Access', value: 'Private · Live and maintained' },
+          stack: {
+            label: 'Core stack',
+            value: 'Next.js 16 · Supabase · PostgreSQL · PWA',
+          },
+        },
+        highlights: {
+          people: { value: '2', label: 'people in one shared collection' },
+          entryPaths: { value: '3', label: 'ways to add a recipe' },
+          sync: { value: 'Live', label: 'real-time collection updates' },
+        },
+        context: {
+          title: 'A household cookbook instead of another recipe archive',
+          body:
+            'Recipes arrived from messages, websites, family notes, and improvised adjustments. Saving links did not preserve the useful version, and generic recipe platforms added discovery features where the real need was a small, trusted shared collection.',
+          bodyTwo:
+            'Cookbook was therefore designed as a private product for Ivo and Ana: quick on a phone, comfortable on desktop, and centred on the recipe itself rather than social feeds or public profiles.',
+        },
+        routine: {
+          title: 'The whole routine fits into one product',
+          collection: {
+            title: 'A shared collection',
+            body:
+              'Search, tags, favourites, individual ratings, and live updates keep both people aligned without duplicating recipes or decisions.',
+          },
+          recipe: {
+            title: 'Recipes that adapt',
+            body:
+              'European measurements, serving adjustment, photographs, timing, difficulty, and editable steps turn a saved idea into something usable.',
+          },
+          cooking: {
+            title: 'A mode for the kitchen',
+            body:
+              'Cook Mode presents one step at a time with contextual ingredients, progress, an optional awake screen, and multiple timers.',
+          },
+        },
+        import: {
+          title: 'Assist the import, keep the decision human',
+          body:
+            'A recipe can be written manually, pasted as text, or imported from a public URL. Structured recipe data and local parsing are used first; Gemini only assists when the source needs review or the deterministic path cannot organise it reliably.',
+          bodyTwo:
+            'Every path ends in the same editable preview. Nothing is saved until the user checks names, quantities, steps, timings, and tags and explicitly confirms the result.',
+        },
+        architecture: {
+          title: 'Private by design, useful across devices',
+          description:
+            'The technical structure follows the small household scope while retaining production safeguards and a maintainable boundary between interface, data, media, and assisted parsing.',
+          interface: {
+            title: 'Next.js + React',
+            body: 'Mobile-first routes, server rendering, focused client interactions, and an installable PWA.',
+          },
+          data: {
+            title: 'Supabase + PostgreSQL',
+            body: 'Authentication, relational recipes, real-time updates, and Row Level Security for private access.',
+          },
+          media: {
+            title: 'Private image storage',
+            body: 'User-controlled crop, validated uploads, and automatic WebP optimisation with Sharp.',
+          },
+          assist: {
+            title: 'Bounded AI assistance',
+            body: 'Zod-validated results, deterministic extraction first, and Gemini as a reviewable fallback.',
+          },
+          note:
+            'The repository also includes automated coverage for import, recipe operations, timers, authentication, storage, and validation behaviour.',
+        },
+        identity: {
+          title: 'A private utility can still have a point of view',
+          body:
+            'Warm editorial typography, a food-led palette, and Chef Pitéu turn repeated operational moments into a friendly experience. The mascot supports guidance and feedback without taking attention away from the recipe.',
+        },
+        outcome: {
+          title: 'A small product built around a real shared habit',
+          body:
+            'Cookbook is live as a private application and covers the complete loop from capturing a recipe to cooking it: collection, import, review, images, serving adjustment, favourites, ratings, steps, timers, backup, and real-time synchronisation.',
+          bodyTwo:
+            'Keeping access private is part of the product decision, not a missing demo. The case study uses selected screens and the public source repository to make the interaction design and engineering work visible without opening the household data.',
+        },
+      },
       portfolio: {
         metaDescription:
           'Case study of Ivo Camacho’s bilingual, accessible, and responsive professional portfolio built with React, TypeScript, Vite, and i18next.',
@@ -482,7 +605,7 @@ export const en = {
         },
         highlights: {
           languages: { value: '2', label: 'languages in one interface' },
-          caseStudies: { value: '3', label: 'detailed case studies' },
+          caseStudies: { value: '4', label: 'detailed case studies' },
           technicalAreas: { value: '6', label: 'evidence-backed technical areas' },
         },
         purpose: {
@@ -490,7 +613,7 @@ export const en = {
           body:
             'The brief was to help a recruiter or technical reader understand, within a few minutes, what I work on, what I have built, and how I approach decisions. A repository already shows files and commits; this site adds context, trade-offs, and outcomes.',
           bodyTwo:
-            'That led to a small top-level structure — Home, Projects, About, and CV — and three projects presented in depth. Content priority follows professional value rather than repository count or creation date.',
+            'That led to a small top-level structure — Home, Projects, About, and CV — and four projects presented in depth. Content priority follows professional value rather than repository count or creation date.',
         },
         principles: {
           title: 'An editorial system, not a template aesthetic',
@@ -633,7 +756,7 @@ export const en = {
         impact: {
           label: 'From code to impact',
           title: 'Projects that turn knowledge into practical solutions.',
-          projects: { value: '03', label: 'detailed case studies' },
+          projects: { value: '04', label: 'detailed case studies' },
           areas: { value: '03', label: 'core areas of work' },
           languages: { value: '02', label: 'languages across the website' },
         },

@@ -9,6 +9,7 @@ export const skillGroups: readonly SkillGroup[] = [
         name: 'TypeScript',
         evidenceProjectIds: [
           'job-application-tracker',
+          'cookbook',
           'professional-portfolio',
         ],
       },
@@ -20,13 +21,14 @@ export const skillGroups: readonly SkillGroup[] = [
         name: 'React',
         evidenceProjectIds: [
           'job-application-tracker',
+          'cookbook',
           'professional-portfolio',
         ],
         evidenceExperienceIds: ['software-developer-intern'],
       },
       {
         name: 'Next.js',
-        evidenceProjectIds: ['job-application-tracker'],
+        evidenceProjectIds: ['job-application-tracker', 'cookbook'],
       },
       {
         name: 'Vite',
@@ -37,6 +39,7 @@ export const skillGroups: readonly SkillGroup[] = [
         name: 'Tailwind CSS',
         evidenceProjectIds: [
           'job-application-tracker',
+          'cookbook',
           'professional-portfolio',
         ],
       },
@@ -48,11 +51,11 @@ export const skillGroups: readonly SkillGroup[] = [
     skills: [
       {
         name: 'Supabase',
-        evidenceProjectIds: ['job-application-tracker'],
+        evidenceProjectIds: ['job-application-tracker', 'cookbook'],
       },
       {
         name: 'PostgreSQL',
-        evidenceProjectIds: ['job-application-tracker'],
+        evidenceProjectIds: ['job-application-tracker', 'cookbook'],
       },
       {
         name: 'Microsoft SQL Server',
@@ -89,6 +92,7 @@ export const skillGroups: readonly SkillGroup[] = [
         evidenceProjectIds: [
           'job-application-tracker',
           'als-thesis',
+          'cookbook',
           'professional-portfolio',
         ],
       },
@@ -97,12 +101,13 @@ export const skillGroups: readonly SkillGroup[] = [
         evidenceProjectIds: [
           'job-application-tracker',
           'als-thesis',
+          'cookbook',
           'professional-portfolio',
         ],
       },
       {
         name: 'Vercel',
-        evidenceProjectIds: ['job-application-tracker'],
+        evidenceProjectIds: ['job-application-tracker', 'cookbook'],
       },
     ],
   },
@@ -116,6 +121,7 @@ export const skillGroups: readonly SkillGroup[] = [
         evidenceProjectIds: [
           'job-application-tracker',
           'als-thesis',
+          'cookbook',
           'professional-portfolio',
         ],
       },
@@ -125,13 +131,18 @@ export const skillGroups: readonly SkillGroup[] = [
         evidenceProjectIds: [
           'job-application-tracker',
           'als-thesis',
+          'cookbook',
           'professional-portfolio',
         ],
       },
       {
         name: 'Technical documentation',
         labelKey: 'content.skills.technicalDocumentation',
-        evidenceProjectIds: ['als-thesis', 'professional-portfolio'],
+        evidenceProjectIds: [
+          'als-thesis',
+          'cookbook',
+          'professional-portfolio',
+        ],
       },
       {
         name: 'Technical support',

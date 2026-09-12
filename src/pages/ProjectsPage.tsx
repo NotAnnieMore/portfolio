@@ -10,6 +10,7 @@ import { usePageMeta } from '../utils/usePageMeta'
 const projectNoteKeys: Record<string, string> = {
   'job-application-tracker': 'pages.projects.imageNotes.tracker',
   'als-thesis': 'pages.projects.imageNotes.thesis',
+  cookbook: 'pages.projects.imageNotes.cookbook',
   'professional-portfolio': 'pages.projects.imageNotes.portfolio',
 }
 
@@ -77,7 +78,7 @@ export function ProjectsPage() {
       >
         <div className="mx-auto max-w-6xl px-6 lg:px-10">
           <EditorialSectionIntro
-            count={`${String(projects.length).padStart(2, '0')} / 03`}
+            count={`${String(projects.length).padStart(2, '0')} / ${String(projects.length).padStart(2, '0')}`}
             description={t('pages.projects.featuredIntroduction')}
             eyebrow={t('pages.projects.featuredLabel')}
             note={t('pages.projects.featuredNote')}

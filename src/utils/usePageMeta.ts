@@ -72,6 +72,8 @@ function socialImageForPath(pathname: string) {
             ? 'job-application-tracker'
             : route.startsWith('projects/als-prognosis-thesis')
               ? 'als-prognosis-thesis'
+              : route.startsWith('projects/cookbook')
+                ? 'cookbook'
               : route.startsWith('projects/professional-portfolio')
                 ? 'professional-portfolio'
                 : 'home'

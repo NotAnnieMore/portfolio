@@ -7,7 +7,7 @@
 ## Highlights
 
 - English and European Portuguese content on stable `/en` and `/pt` routes.
-- Three detailed case studies: a live job application tracker, ALS prognosis research, and this portfolio.
+- Four detailed case studies, with three featured on the home page: a live job application tracker, ALS prognosis research, a private shared cookbook, and this portfolio.
 - A responsive editorial interface with dedicated desktop, tablet, and mobile compositions.
 - Light and dark themes based on semantic colour tokens.
 - Accessible navigation, visible focus states, reduced-motion support, descriptive image alternatives, and a skip link.
@@ -20,7 +20,9 @@
 | --- | --- | --- |
 | [Job Application Tracker](https://jobs.ivocamacho.com) | Full-stack product, live and maintained | Next.js, React, TypeScript, Supabase, PostgreSQL, RLS |
 | [Explainable Machine Learning for ALS Prognosis](https://github.com/NotAnnieMore/ALSThesis) | Completed academic research | Python, Jupyter Notebook, Machine Learning, Explainable AI |
-| Professional Portfolio | Bilingual editorial website | React, TypeScript, Vite, Tailwind CSS, React Router, i18next |
+| [Cookbook](https://github.com/NotAnnieMore/cookbook) | Private shared product, live and maintained | Next.js, React, TypeScript, Supabase, PostgreSQL, Gemini, PWA |
+
+The [Professional Portfolio case study](https://ivocamacho.com/en/projects/professional-portfolio) remains available as an additional record of the website’s design and implementation.
 
 ## Interface
 
